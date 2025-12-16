@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rent Increase Notice</title>
+  <style>
+    @media print {
+      body { margin: 0; }
+      .page { box-shadow: none; }
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 12pt;
+      line-height: 1.5;
+      color: #000;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    
+    .page {
+      max-width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto;
+      padding: 1in;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    h1 {
+      font-size: 16pt;
+      font-weight: bold;
+      margin: 0 0 20px 0;
+    }
+    
+    p {
+      margin: 0 0 15px 0;
+    }
+    
+    .header-info {
+      margin-bottom: 8px;
+    }
+    
+    .re-line {
+      margin: 20px 0;
+      font-weight: bold;
+    }
+    
+    .section-header {
+      font-weight: bold;
+      margin: 20px 0 10px 0;
+    }
+    
+    .new-rent {
+      font-weight: bold;
+    }
+    
+    .signature-block {
+      margin-top: 30px;
+    }
+    
+    .signature-line {
+      margin: 20px 0 15px 0;
+    }
+    
+    .contact-info {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>Rent Increase Notice</h1>
+    
+    <p class="header-info">{{property_address}}</p>
+    
+    <p class="header-info">Tenant Name(s): {{tenant_name}}</p>
+    
+    <p class="header-info">Address: {{tenant_address}}</p>
+    
+    <p class="re-line">RE: THIS IS OFFICIAL NOTICE THAT YOUR RENT WILL INCREASE.</p>
+    
+    <p>Date: {{notice_date}}</p>
+    
+    <p>Dear {{tenant_first_name}},</p>
+    
+    <p class="section-header">Notice of Rent Increase</p>
+    <p>Your rent will increase to <span class="new-rent">{{new_rent_amount}}</span> starting on {{effective_date}}. You have {{response_days}} days to respond.</p>
+    
+    <p class="section-header">Acceptance of Rent Increase</p>
+    <p>If no response is provided within the timeframe specified above, and you remain on the property after the effective date, this will be considered your acceptance of the new rental terms.</p>
+    
+    <p class="section-header">Rejection of Rent Increase</p>
+    <p>If you choose to reject the rent increase, your at-will lease will terminate, and you must vacate the property no later than the effective date of your new rent. Failure to vacate by this date may result in legal action, including eviction.</p>
+    
+    <p>If you have any questions or would like to discuss this notice, feel free to contact me at any time.</p>
+    
+    <div class="signature-block">
+      <p>Sincerely,</p>
+      
+      <p>{{landlord_name}}, {{landlord_title}}</p>
+      
+      <p class="signature-line">Signature ______________________________________</p>
+      
+      <p class="contact-info">{{landlord_address}}</p>
+      <p class="contact-info">Phone Number: {{landlord_phone}}</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annual Unit Inspection</title>
+  <style>
+    @media print {
+      body { margin: 0; background: #fff; }
+      .page { box-shadow: none; padding: 0.5in; }
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 11pt;
+      line-height: 1.4;
+      color: #000;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    
+    .page {
+      max-width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto;
+      padding: 0.75in;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    h1 {
+      text-align: center;
+      font-size: 18pt;
+      font-weight: bold;
+      margin: 0 0 5px 0;
+    }
+    
+    .subtitle {
+      text-align: center;
+      font-size: 12pt;
+      margin: 0 0 25px 0;
+      color: #444;
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+    
+    th, td {
+      border: 1px solid #000;
+      padding: 6px 10px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    
+    th {
+      background: #e0e0e0;
+      font-weight: bold;
+    }
+    
+    .header-table {
+      margin-bottom: 20px;
+    }
+    
+    .header-table td {
+      width: 50%;
+      height: 35px;
+    }
+    
+    .header-table .label {
+      font-weight: bold;
+      width: 80px;
+      display: inline-block;
+    }
+    
+    .checklist-table th:first-child {
+      width: 50%;
+    }
+    
+    .checklist-table th:nth-child(2) {
+      width: 12%;
+      text-align: center;
+    }
+    
+    .checklist-table th:nth-child(3) {
+      width: 38%;
+    }
+    
+    .checklist-table td:nth-child(2) {
+      text-align: center;
+    }
+    
+    .checklist-table td {
+      height: 28px;
+    }
+    
+    .section-row td {
+      background: #d0d0d0;
+      font-weight: bold;
+    }
+    
+    .notes-section {
+      margin: 25px 0;
+    }
+    
+    .notes-section h2 {
+      font-size: 11pt;
+      font-weight: bold;
+      margin: 0 0 10px 0;
+    }
+    
+    .notes-box {
+      border: 1px solid #000;
+      min-height: 80px;
+      padding: 10px;
+    }
+    
+    .signature-table {
+      margin-top: 30px;
+    }
+    
+    .signature-table td {
+      width: 50%;
+      height: 50px;
+      border: none;
+      vertical-align: bottom;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>ANNUAL UNIT INSPECTION</h1>
+    <p class="subtitle">Preventive Maintenance Check</p>
+    
+    <!-- Header Info -->
+    <table class="header-table">
+      <tr>
+        <td><span class="label">Property:</span> {{property_address}}</td>
+        <td><span class="label">Unit #:</span> {{unit_number}}</td>
+      </tr>
+      <tr>
+        <td><span class="label">Tenant:</span> {{tenant_name}}</td>
+        <td><span class="label">Date:</span> {{inspection_date}}</td>
+      </tr>
+    </table>
+    
+    <!-- Main Checklist -->
+    <table class="checklist-table">
+      <thead>
+        <tr>
+          <th>ITEM</th>
+          <th>OK</th>
+          <th>NOTES / FOLLOW-UP</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- SAFETY -->
+        <tr class="section-row"><td colspan="3">SAFETY</td></tr>
+        <tr><td>Smoke Detector(s) — test & battery</td><td></td><td></td></tr>
+        <tr><td>CO Detector — test & battery</td><td></td><td></td></tr>
+        <tr><td>Fire Extinguisher (if provided)</td><td></td><td></td></tr>
+        
+        <!-- PLUMBING -->
+        <tr class="section-row"><td colspan="3">PLUMBING</td></tr>
+        <tr><td>Leaks Under Kitchen Sink</td><td></td><td></td></tr>
+        <tr><td>Leaks Under Bathroom Sink(s)</td><td></td><td></td></tr>
+        <tr><td>Toilet Running/Leaking at Base</td><td></td><td></td></tr>
+        <tr><td>Dripping Faucets</td><td></td><td></td></tr>
+        <tr><td>Caulking (tub/shower/sink)</td><td></td><td></td></tr>
+        <tr><td>Water Heater (if in unit)</td><td></td><td></td></tr>
+        
+        <!-- HVAC -->
+        <tr class="section-row"><td colspan="3">HVAC</td></tr>
+        <tr><td>HVAC Filter — replace if needed</td><td></td><td></td></tr>
+        <tr><td>Vents Clear/Unobstructed</td><td></td><td></td></tr>
+        <tr><td>Thermostat Working</td><td></td><td></td></tr>
+        
+        <!-- APPLIANCES -->
+        <tr class="section-row"><td colspan="3">APPLIANCES</td></tr>
+        <tr><td>Refrigerator (seals, drip pan)</td><td></td><td></td></tr>
+        <tr><td>Stove/Oven — burners working</td><td></td><td></td></tr>
+        <tr><td>Exhaust Fan (range hood)</td><td></td><td></td></tr>
+        <tr><td>Dishwasher (leaks, drainage)</td><td></td><td></td></tr>
+        <tr><td>Garbage Disposal</td><td></td><td></td></tr>
+        <tr><td>Washer/Dryer (if in unit)</td><td></td><td></td></tr>
+        <tr><td>Dryer Vent — clear of lint</td><td></td><td></td></tr>
+        
+        <!-- GENERAL CONDITION -->
+        <tr class="section-row"><td colspan="3">GENERAL CONDITION</td></tr>
+        <tr><td>Windows Open/Close/Lock</td><td></td><td></td></tr>
+        <tr><td>Doors Close & Latch Properly</td><td></td><td></td></tr>
+        <tr><td>Outlets & Switches Working</td><td></td><td></td></tr>
+        <tr><td>Signs of Pests/Rodents</td><td></td><td></td></tr>
+        <tr><td>Signs of Mold/Moisture</td><td></td><td></td></tr>
+        <tr><td>Ceiling/Walls (stains, damage)</td><td></td><td></td></tr>
+        <tr><td>Floors (damage, trip hazards)</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    
+    <!-- Maintenance Notes -->
+    <div class="notes-section">
+      <h2>MAINTENANCE TO SCHEDULE:</h2>
+      <div class="notes-box"></div>
+    </div>
+    
+    <!-- Signatures -->
+    <table class="signature-table">
+      <tr>
+        <td>Inspector: ______________________________</td>
+        <td>Tenant: ______________________________</td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>

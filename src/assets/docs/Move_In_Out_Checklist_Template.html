@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Move-In / Move-Out Checklist</title>
+  <style>
+    @media print {
+      body { margin: 0; background: #fff; }
+      .page { box-shadow: none; padding: 0.5in; }
+      table { page-break-inside: avoid; }
+      .section-header { page-break-after: avoid; }
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 10pt;
+      line-height: 1.3;
+      color: #000;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    
+    .page {
+      max-width: 8.5in;
+      margin: 0 auto;
+      padding: 0.75in;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    h1 {
+      text-align: center;
+      font-size: 16pt;
+      font-weight: bold;
+      margin: 0 0 5px 0;
+    }
+    
+    h2 {
+      font-size: 11pt;
+      font-weight: bold;
+      margin: 20px 0 10px 0;
+    }
+    
+    .subtitle {
+      text-align: center;
+      font-size: 10pt;
+      margin: 0 0 20px 0;
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 15px;
+    }
+    
+    th, td {
+      border: 1px solid #000;
+      padding: 5px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    
+    th {
+      background: #e8e8e8;
+      font-weight: bold;
+    }
+    
+    .header-table td:first-child {
+      font-weight: bold;
+      width: 140px;
+      background: #f5f5f5;
+    }
+    
+    .dates-table {
+      margin-bottom: 15px;
+    }
+    
+    .dates-table th {
+      width: 50%;
+      text-align: center;
+    }
+    
+    .dates-table td {
+      text-align: center;
+      height: 40px;
+    }
+    
+    .legend {
+      font-size: 9pt;
+      margin-bottom: 15px;
+      padding: 8px;
+      background: #f5f5f5;
+      border: 1px solid #ccc;
+    }
+    
+    .checklist-table th {
+      text-align: center;
+      font-size: 9pt;
+    }
+    
+    .checklist-table th:first-child {
+      text-align: left;
+      width: 28%;
+    }
+    
+    .checklist-table .condition-col {
+      width: 10%;
+      text-align: center;
+    }
+    
+    .checklist-table .notes-col {
+      width: 26%;
+    }
+    
+    .checklist-table td {
+      height: 22px;
+    }
+    
+    .checklist-table td:not(:first-child) {
+      text-align: center;
+    }
+    
+    .section-row td {
+      background: #d9d9d9;
+      font-weight: bold;
+      text-align: left !important;
+    }
+    
+    .meter-table td:first-child {
+      font-weight: bold;
+      width: 33%;
+    }
+    
+    .meter-table td {
+      height: 30px;
+    }
+    
+    .comments-table td:first-child {
+      font-weight: bold;
+      width: 80px;
+      background: #f5f5f5;
+    }
+    
+    .comments-table td:last-child {
+      height: 50px;
+    }
+    
+    .signature-section {
+      margin-top: 20px;
+    }
+    
+    .signature-table {
+      margin-bottom: 15px;
+    }
+    
+    .signature-table th {
+      text-align: center;
+      background: #d9d9d9;
+    }
+    
+    .signature-table td {
+      width: 50%;
+      height: 60px;
+      vertical-align: bottom;
+      padding-bottom: 10px;
+    }
+    
+    .notice {
+      font-size: 9pt;
+      margin-top: 15px;
+      padding: 10px;
+      background: #f5f5f5;
+      border: 1px solid #ccc;
+    }
+    
+    .notice strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>MOVE-IN / MOVE-OUT CHECKLIST</h1>
+    <p class="subtitle">Property Condition Documentation</p>
+    
+    <!-- Header Info -->
+    <table class="header-table">
+      <tr>
+        <td>Property Address:</td>
+        <td>{{property_address}}</td>
+      </tr>
+      <tr>
+        <td>Unit #:</td>
+        <td>{{unit_number}}</td>
+      </tr>
+      <tr>
+        <td>Tenant Name(s):</td>
+        <td>{{tenant_name}}</td>
+      </tr>
+      <tr>
+        <td>Landlord/Agent:</td>
+        <td>{{landlord_name}}</td>
+      </tr>
+    </table>
+    
+    <!-- Move-In/Out Dates -->
+    <table class="dates-table">
+      <tr>
+        <th>MOVE-IN</th>
+        <th>MOVE-OUT</th>
+      </tr>
+      <tr>
+        <td>Date: _____________________</td>
+        <td>Date: _____________________</td>
+      </tr>
+    </table>
+    
+    <!-- Legend -->
+    <div class="legend">
+      <strong>CONDITION RATINGS:</strong> E = Excellent &nbsp;|&nbsp; G = Good &nbsp;|&nbsp; F = Fair &nbsp;|&nbsp; P = Poor &nbsp;|&nbsp; N/A = Not Applicable
+    </div>
+    
+    <!-- Main Checklist Table -->
+    <table class="checklist-table">
+      <thead>
+        <tr>
+          <th rowspan="2">ITEM</th>
+          <th colspan="2">MOVE-IN</th>
+          <th colspan="2">MOVE-OUT</th>
+        </tr>
+        <tr>
+          <th class="condition-col">Condition</th>
+          <th class="notes-col">Notes</th>
+          <th class="condition-col">Condition</th>
+          <th class="notes-col">Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- KITCHEN -->
+        <tr class="section-row"><td colspan="5">KITCHEN</td></tr>
+        <tr><td>Floors</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Walls/Ceiling</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Light Fixtures</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Electrical Outlets</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Windows/Screens</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Window Coverings</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Countertops</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Cabinets (inside & out)</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Sink & Faucet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Garbage Disposal</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Dishwasher</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Refrigerator (inside & out)</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Freezer (inside & out)</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Stove/Oven</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Range Hood/Exhaust Fan</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Microwave</td><td></td><td></td><td></td><td></td></tr>
+        
+        <!-- LIVING ROOM / DINING ROOM -->
+        <tr class="section-row"><td colspan="5">LIVING ROOM / DINING ROOM</td></tr>
+        <tr><td>Floors/Carpet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Walls/Ceiling</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Light Fixtures</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Electrical Outlets</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Windows/Screens</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Window Coverings</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Doors/Hardware</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Closet (if applicable)</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Fireplace (if applicable)</td><td></td><td></td><td></td><td></td></tr>
+        
+        <!-- BEDROOM 1 -->
+        <tr class="section-row"><td colspan="5">BEDROOM 1</td></tr>
+        <tr><td>Floors/Carpet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Walls/Ceiling</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Light Fixtures</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Electrical Outlets</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Windows/Screens</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Window Coverings</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Doors/Hardware</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Closet Doors/Shelves</td><td></td><td></td><td></td><td></td></tr>
+        
+        <!-- BEDROOM 2 -->
+        <tr class="section-row"><td colspan="5">BEDROOM 2 (if applicable)</td></tr>
+        <tr><td>Floors/Carpet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Walls/Ceiling</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Light Fixtures</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Electrical Outlets</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Windows/Screens</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Window Coverings</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Doors/Hardware</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Closet Doors/Shelves</td><td></td><td></td><td></td><td></td></tr>
+        
+        <!-- BEDROOM 3 -->
+        <tr class="section-row"><td colspan="5">BEDROOM 3 (if applicable)</td></tr>
+        <tr><td>Floors/Carpet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Walls/Ceiling</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Light Fixtures</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Electrical Outlets</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Windows/Screens</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Window Coverings</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Doors/Hardware</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Closet Doors/Shelves</td><td></td><td></td><td></td><td></td></tr>
+        
+        <!-- BATHROOM 1 -->
+        <tr class="section-row"><td colspan="5">BATHROOM 1</td></tr>
+        <tr><td>Floors</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Walls/Ceiling</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Light Fixtures</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Electrical Outlets</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Exhaust Fan</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Mirror/Medicine Cabinet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Sink & Faucet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Countertop/Vanity</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Toilet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Bathtub/Shower</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Shower Door/Curtain Rod</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Towel Bars/Hooks</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Toilet Paper Holder</td><td></td><td></td><td></td><td></td></tr>
+        
+        <!-- BATHROOM 2 -->
+        <tr class="section-row"><td colspan="5">BATHROOM 2 (if applicable)</td></tr>
+        <tr><td>Floors</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Walls/Ceiling</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Light Fixtures</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Electrical Outlets</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Exhaust Fan</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Mirror/Medicine Cabinet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Sink & Faucet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Countertop/Vanity</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Toilet</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Bathtub/Shower</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Shower Door/Curtain Rod</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Towel Bars/Hooks</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Toilet Paper Holder</td><td></td><td></td><td></td><td></td></tr>
+        
+        <!-- EXTERIOR / GARAGE / GROUNDS -->
+        <tr class="section-row"><td colspan="5">EXTERIOR / GARAGE / GROUNDS</td></tr>
+        <tr><td>Entry Door(s)</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Doorbell</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Porch/Deck</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Patio/Balcony</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Yard/Landscaping</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Garage Door</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Garage Floor</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Driveway/Parking</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Mailbox</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Exterior Lighting</td><td></td><td></td><td></td><td></td></tr>
+        
+        <!-- GENERAL / UTILITIES / SAFETY -->
+        <tr class="section-row"><td colspan="5">GENERAL / UTILITIES / SAFETY</td></tr>
+        <tr><td>Smoke Detectors</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Carbon Monoxide Detectors</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Thermostat</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>HVAC Filter</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Water Heater</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Washer/Dryer</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Washer/Dryer Hookups</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Keys Provided</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Garage Remotes</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Other:</td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    
+    <!-- Meter Readings -->
+    <h2>METER READINGS (if applicable)</h2>
+    <table class="meter-table">
+      <tr>
+        <th>Utility</th>
+        <th>Move-In Reading</th>
+        <th>Move-Out Reading</th>
+      </tr>
+      <tr>
+        <td>Electric</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Gas</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Water</td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+    
+    <!-- Additional Comments -->
+    <h2>ADDITIONAL COMMENTS / NOTES</h2>
+    <table class="comments-table">
+      <tr>
+        <td>Move-In:</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Move-Out:</td>
+        <td></td>
+      </tr>
+    </table>
+    
+    <!-- Acknowledgment -->
+    <h2>ACKNOWLEDGMENT</h2>
+    <p>By signing below, both parties acknowledge that they have jointly inspected the property and agree that the conditions noted above accurately reflect the state of the property at the time of each inspection.</p>
+    
+    <!-- Signatures -->
+    <div class="signature-section">
+      <table class="signature-table">
+        <tr>
+          <th colspan="2">MOVE-IN SIGNATURES</th>
+        </tr>
+        <tr>
+          <td>Tenant Signature: _________________________<br><br>Date: _________________________</td>
+          <td>Landlord/Agent Signature: _________________________<br><br>Date: _________________________</td>
+        </tr>
+      </table>
+      
+      <table class="signature-table">
+        <tr>
+          <th colspan="2">MOVE-OUT SIGNATURES</th>
+        </tr>
+        <tr>
+          <td>Tenant Signature: _________________________<br><br>Date: _________________________</td>
+          <td>Landlord/Agent Signature: _________________________<br><br>Date: _________________________</td>
+        </tr>
+      </table>
+    </div>
+    
+    <!-- Security Deposit Notice -->
+    <div class="notice">
+      <strong>SECURITY DEPOSIT NOTICE:</strong>
+      This checklist serves as documentation for the condition of the property. Discrepancies between move-in and move-out conditions may affect the return of the security deposit. Tenants are encouraged to take photos at both inspections.
+    </div>
+  </div>
+</body>
+</html>

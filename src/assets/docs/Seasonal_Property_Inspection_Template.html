@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seasonal Property Inspection</title>
+  <style>
+    @media print {
+      body { margin: 0; background: #fff; }
+      .page { box-shadow: none; padding: 0.5in; }
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 11pt;
+      line-height: 1.4;
+      color: #000;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    
+    .page {
+      max-width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto;
+      padding: 0.75in;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    h1 {
+      text-align: center;
+      font-size: 18pt;
+      font-weight: bold;
+      margin: 0 0 5px 0;
+    }
+    
+    .subtitle {
+      text-align: center;
+      font-size: 12pt;
+      margin: 0 0 25px 0;
+      color: #444;
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+    
+    th, td {
+      border: 1px solid #000;
+      padding: 6px 10px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    
+    th {
+      background: #e0e0e0;
+      font-weight: bold;
+    }
+    
+    .header-table {
+      margin-bottom: 20px;
+    }
+    
+    .header-table td {
+      width: 50%;
+      height: 35px;
+    }
+    
+    .header-table .label {
+      font-weight: bold;
+      width: 100px;
+      display: inline-block;
+    }
+    
+    .season-options {
+      font-size: 10pt;
+    }
+    
+    .checklist-table th:first-child {
+      width: 50%;
+    }
+    
+    .checklist-table th:nth-child(2) {
+      width: 15%;
+      text-align: center;
+    }
+    
+    .checklist-table th:nth-child(3) {
+      width: 35%;
+    }
+    
+    .checklist-table td:nth-child(2) {
+      text-align: center;
+    }
+    
+    .checklist-table td {
+      height: 28px;
+    }
+    
+    .section-row td {
+      background: #d0d0d0;
+      font-weight: bold;
+    }
+    
+    .notes-section {
+      margin: 25px 0;
+    }
+    
+    .notes-section h2 {
+      font-size: 11pt;
+      font-weight: bold;
+      margin: 0 0 10px 0;
+    }
+    
+    .notes-box {
+      border: 1px solid #000;
+      min-height: 100px;
+      padding: 10px;
+    }
+    
+    .signature-section {
+      margin-top: 30px;
+    }
+    
+    .signature-line {
+      display: inline-block;
+      margin-right: 50px;
+    }
+    
+    .notice {
+      font-size: 10pt;
+      margin-top: 25px;
+      padding: 10px;
+      background: #f5f5f5;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>SEASONAL PROPERTY INSPECTION</h1>
+    <p class="subtitle">Exterior & Common Areas</p>
+    
+    <!-- Header Info -->
+    <table class="header-table">
+      <tr>
+        <td><span class="label">Property:</span> {{property_address}}</td>
+        <td><span class="label">Date:</span> {{inspection_date}}</td>
+      </tr>
+      <tr>
+        <td><span class="label">Inspector:</span> {{inspector_name}}</td>
+        <td>
+          <span class="label">Season:</span>
+          <span class="season-options">
+            ☐ Spring &nbsp; ☐ Summer &nbsp; ☐ Fall &nbsp; ☐ Winter
+          </span>
+        </td>
+      </tr>
+    </table>
+    
+    <!-- Main Checklist -->
+    <table class="checklist-table">
+      <thead>
+        <tr>
+          <th>ITEM</th>
+          <th>OK</th>
+          <th>ACTION NEEDED</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- ROOF & EXTERIOR -->
+        <tr class="section-row"><td colspan="3">ROOF & EXTERIOR</td></tr>
+        <tr><td>Roof (visible damage, missing shingles)</td><td></td><td></td></tr>
+        <tr><td>Gutters & Downspouts (clear, secure)</td><td></td><td></td></tr>
+        <tr><td>Chimney/Vents</td><td></td><td></td></tr>
+        <tr><td>Siding/Exterior Walls</td><td></td><td></td></tr>
+        <tr><td>Foundation (cracks, settling)</td><td></td><td></td></tr>
+        <tr><td>Grading & Drainage</td><td></td><td></td></tr>
+        
+        <!-- DOORS & WINDOWS -->
+        <tr class="section-row"><td colspan="3">DOORS & WINDOWS</td></tr>
+        <tr><td>Entry Doors (all units)</td><td></td><td></td></tr>
+        <tr><td>Common Area Doors</td><td></td><td></td></tr>
+        <tr><td>Storm/Screen Doors</td><td></td><td></td></tr>
+        <tr><td>Windows (exterior condition)</td><td></td><td></td></tr>
+        <tr><td>Weather Stripping/Seals</td><td></td><td></td></tr>
+        
+        <!-- GROUNDS & PARKING -->
+        <tr class="section-row"><td colspan="3">GROUNDS & PARKING</td></tr>
+        <tr><td>Driveway/Parking Lot (cracks, potholes)</td><td></td><td></td></tr>
+        <tr><td>Walkways & Sidewalks</td><td></td><td></td></tr>
+        <tr><td>Steps & Handrails</td><td></td><td></td></tr>
+        <tr><td>Fencing/Gates</td><td></td><td></td></tr>
+        <tr><td>Landscaping/Tree Trimming</td><td></td><td></td></tr>
+        <tr><td>Lawn/Snow Removal Needs</td><td></td><td></td></tr>
+        <tr><td>Exterior Lighting</td><td></td><td></td></tr>
+        <tr><td>Mailboxes</td><td></td><td></td></tr>
+        <tr><td>Signage/House Numbers</td><td></td><td></td></tr>
+        <tr><td>Trash/Dumpster Area</td><td></td><td></td></tr>
+        
+        <!-- COMMON AREAS -->
+        <tr class="section-row"><td colspan="3">COMMON AREAS</td></tr>
+        <tr><td>Hallways & Stairwells</td><td></td><td></td></tr>
+        <tr><td>Common Lighting</td><td></td><td></td></tr>
+        <tr><td>Entry/Foyer</td><td></td><td></td></tr>
+        <tr><td>Laundry Room</td><td></td><td></td></tr>
+        <tr><td>Storage Areas</td><td></td><td></td></tr>
+        <tr><td>Basement/Mechanical Room</td><td></td><td></td></tr>
+        <tr><td>Fire Extinguishers (charged/dated)</td><td></td><td></td></tr>
+        <tr><td>Exit Signs & Emergency Lights</td><td></td><td></td></tr>
+        <tr><td>Smoke/CO Detectors (common areas)</td><td></td><td></td></tr>
+        
+        <!-- BUILDING SYSTEMS -->
+        <tr class="section-row"><td colspan="3">BUILDING SYSTEMS (quick check)</td></tr>
+        <tr><td>HVAC Filter (replace if needed)</td><td></td><td></td></tr>
+        <tr><td>Water Heater (leaks, temp setting)</td><td></td><td></td></tr>
+        <tr><td>Sump Pump (test)</td><td></td><td></td></tr>
+        <tr><td>Exterior Hose Bibs (winterize/check)</td><td></td><td></td></tr>
+        <tr><td>Boiler/Furnace (service due?)</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    
+    <!-- Maintenance Notes -->
+    <div class="notes-section">
+      <h2>MAINTENANCE / REPAIRS TO SCHEDULE:</h2>
+      <div class="notes-box"></div>
+    </div>
+    
+    <!-- Signature -->
+    <div class="signature-section">
+      <span class="signature-line">Inspector Signature: ______________________________</span>
+      <span class="signature-line">Date: ________________</span>
+    </div>
+    
+    <!-- Note -->
+    <div class="notice">
+      <strong>Note:</strong> Individual unit interiors should be inspected annually using a separate unit inspection checklist.
+    </div>
+  </div>
+</body>
+</html>

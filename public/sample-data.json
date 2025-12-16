@@ -1,0 +1,485 @@
+{
+  "version": "1.0",
+  "exportDate": "2025-01-15",
+  "description": "Sample property management data showcasing the app's features",
+  "properties": [
+    {
+      "id": "prop-001",
+      "address": "123 Maple Street",
+      "city": "Portland",
+      "state": "ME",
+      "zip": "04101",
+      "type": "Single Family",
+      "purchasePrice": 285000,
+      "purchaseDate": "2022-06-15",
+      "loan": {
+        "balance": 228000,
+        "rate": 4.25,
+        "payment": 1121
+      },
+      "expenses": {
+        "taxes": 350,
+        "insurance": 125,
+        "water": 45,
+        "sewer": 35,
+        "gas": 80,
+        "electric": 0,
+        "trash": 25,
+        "maintenance": 150,
+        "management": 0,
+        "vacancy": 100,
+        "other": 50
+      },
+      "features": ["garage", "yard", "central-air", "washer-dryer"],
+      "customFeatures": ["Fenced backyard", "New roof (2023)"],
+      "photos": [],
+      "featuredPhotoId": null,
+      "units": [
+        {
+          "id": "unit-001",
+          "unit": "Main House",
+          "building": "",
+          "beds": 3,
+          "baths": 2,
+          "sqft": 1850,
+          "rent": 2400,
+          "features": ["garage", "yard", "central-air", "washer-dryer"],
+          "customFeatures": ["Granite countertops", "Hardwood floors"],
+          "photos": [],
+          "featuredPhotoId": null,
+          "floorPlan": null
+        }
+      ]
+    },
+    {
+      "id": "prop-002",
+      "address": "456 Oak Avenue",
+      "city": "Portland",
+      "state": "ME",
+      "zip": "04102",
+      "type": "Multi-Family",
+      "purchasePrice": 425000,
+      "purchaseDate": "2021-03-20",
+      "loan": {
+        "balance": 340000,
+        "rate": 3.875,
+        "payment": 1598
+      },
+      "expenses": {
+        "taxes": 520,
+        "insurance": 185,
+        "water": 95,
+        "sewer": 75,
+        "gas": 150,
+        "electric": 0,
+        "trash": 60,
+        "maintenance": 200,
+        "management": 0,
+        "vacancy": 150,
+        "other": 75
+      },
+      "features": ["parking", "storage"],
+      "customFeatures": ["Coin laundry in basement", "Recently renovated"],
+      "photos": [],
+      "featuredPhotoId": null,
+      "units": [
+        {
+          "id": "unit-002",
+          "unit": "Unit A",
+          "building": "Front",
+          "beds": 2,
+          "baths": 1,
+          "sqft": 950,
+          "rent": 1600,
+          "features": ["parking", "dishwasher"],
+          "customFeatures": ["Bay windows"],
+          "photos": [],
+          "featuredPhotoId": null,
+          "floorPlan": null
+        },
+        {
+          "id": "unit-003",
+          "unit": "Unit B",
+          "building": "Middle",
+          "beds": 1,
+          "baths": 1,
+          "sqft": 750,
+          "rent": 1300,
+          "features": ["parking"],
+          "customFeatures": [],
+          "photos": [],
+          "featuredPhotoId": null,
+          "floorPlan": null
+        },
+        {
+          "id": "unit-004",
+          "unit": "Unit C",
+          "building": "Rear",
+          "beds": 2,
+          "baths": 1.5,
+          "sqft": 1000,
+          "rent": 1650,
+          "features": ["parking", "balcony", "dishwasher"],
+          "customFeatures": ["Private entrance"],
+          "photos": [],
+          "featuredPhotoId": null,
+          "floorPlan": null
+        }
+      ]
+    },
+    {
+      "id": "prop-003",
+      "address": "789 Pine Boulevard",
+      "city": "Portland",
+      "state": "ME",
+      "zip": "04103",
+      "type": "Multi-Family",
+      "purchasePrice": 520000,
+      "purchaseDate": "2023-01-10",
+      "loan": {
+        "balance": 416000,
+        "rate": 5.5,
+        "payment": 2362
+      },
+      "expenses": {
+        "taxes": 640,
+        "insurance": 220,
+        "water": 120,
+        "sewer": 95,
+        "gas": 200,
+        "electric": 0,
+        "trash": 75,
+        "maintenance": 250,
+        "management": 0,
+        "vacancy": 175,
+        "other": 100
+      },
+      "features": ["elevator", "parking", "storage", "fitness-center"],
+      "customFeatures": ["Security system", "Package lockers"],
+      "photos": [],
+      "featuredPhotoId": null,
+      "units": [
+        {
+          "id": "unit-005",
+          "unit": "Apt 101",
+          "building": "Building A",
+          "beds": 0,
+          "baths": 1,
+          "sqft": 550,
+          "rent": 1150,
+          "features": ["parking"],
+          "customFeatures": ["Murphy bed"],
+          "photos": [],
+          "featuredPhotoId": null,
+          "floorPlan": null
+        },
+        {
+          "id": "unit-006",
+          "unit": "Apt 102",
+          "building": "Building A",
+          "beds": 1,
+          "baths": 1,
+          "sqft": 725,
+          "rent": 1400,
+          "features": ["parking", "balcony"],
+          "customFeatures": [],
+          "photos": [],
+          "featuredPhotoId": null,
+          "floorPlan": null
+        },
+        {
+          "id": "unit-007",
+          "unit": "Apt 201",
+          "building": "Building A",
+          "beds": 1,
+          "baths": 1,
+          "sqft": 725,
+          "rent": 1425,
+          "features": ["parking", "balcony"],
+          "customFeatures": ["Corner unit"],
+          "photos": [],
+          "featuredPhotoId": null,
+          "floorPlan": null
+        },
+        {
+          "id": "unit-008",
+          "unit": "Apt 202",
+          "building": "Building A",
+          "beds": 2,
+          "baths": 1.5,
+          "sqft": 1100,
+          "rent": 1850,
+          "features": ["parking", "balcony", "dishwasher", "washer-dryer"],
+          "customFeatures": ["Walk-in closet"],
+          "photos": [],
+          "featuredPhotoId": null,
+          "floorPlan": null
+        }
+      ]
+    }
+  ],
+  "tenants": {
+    "unit-001": {
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@email.com",
+      "phone": "207-555-0123",
+      "hasLease": true,
+      "leaseType": "fixed",
+      "leaseStart": "2024-07-01",
+      "leaseEnd": "2025-06-30",
+      "paymentFrequency": "monthly",
+      "rentDueDay": 1,
+      "monthlyRent": 2400,
+      "securityDeposit": 2400,
+      "roommates": [],
+      "photos": [],
+      "documents": [],
+      "notes": "Excellent tenant, always pays on time. Works from home."
+    },
+    "unit-002": {
+      "name": "Michael Chen",
+      "email": "m.chen@email.com",
+      "phone": "207-555-0147",
+      "hasLease": true,
+      "leaseType": "fixed",
+      "leaseStart": "2024-09-01",
+      "leaseEnd": "2025-08-31",
+      "paymentFrequency": "monthly",
+      "rentDueDay": 1,
+      "monthlyRent": 1550,
+      "securityDeposit": 1600,
+      "roommates": [
+        {
+          "name": "Emily Chen",
+          "email": "emily.chen@email.com",
+          "phone": ""
+        }
+      ],
+      "photos": [],
+      "documents": [],
+      "notes": "Couple, both work downtown. Negotiated $50/month discount for 1-year lease.",
+      "lateFeeWaivers": {
+        "2024-11": {
+          "reason": "Bank error - not tenant's fault",
+          "date": "2024-11-08"
+        }
+      }
+    },
+    "unit-004": {
+      "name": "Jessica Martinez",
+      "email": "jmartinez@email.com",
+      "phone": "207-555-0189",
+      "hasLease": true,
+      "leaseType": "month-to-month",
+      "leaseStart": "2023-04-15",
+      "leaseEnd": null,
+      "paymentFrequency": "monthly",
+      "rentDueDay": 15,
+      "monthlyRent": 1650,
+      "securityDeposit": 1650,
+      "roommates": [],
+      "photos": [],
+      "documents": [],
+      "notes": "Long-term tenant, very reliable. Rent due on 15th per request."
+    },
+    "unit-005": {
+      "name": "David Park",
+      "email": "dpark@email.com",
+      "phone": "207-555-0156",
+      "hasLease": true,
+      "leaseType": "fixed",
+      "leaseStart": "2024-10-01",
+      "leaseEnd": "2025-09-30",
+      "paymentFrequency": "monthly",
+      "rentDueDay": 1,
+      "monthlyRent": 1150,
+      "securityDeposit": 1150,
+      "roommates": [],
+      "photos": [],
+      "documents": [],
+      "notes": "Graduate student, quiet and responsible."
+    },
+    "unit-007": {
+      "name": "Amanda Williams",
+      "email": "awilliams@email.com",
+      "phone": "207-555-0198",
+      "hasLease": true,
+      "leaseType": "fixed",
+      "leaseStart": "2024-08-01",
+      "leaseEnd": "2025-07-31",
+      "paymentFrequency": "biweekly",
+      "rentDueDay": 1,
+      "monthlyRent": 1425,
+      "securityDeposit": 1425,
+      "roommates": [],
+      "photos": [],
+      "documents": [],
+      "notes": "Prefers bi-weekly payments to match paycheck schedule."
+    }
+  },
+  "payments": [
+    {
+      "id": "pay-001",
+      "unitId": "unit-001",
+      "amount": 2400,
+      "date": "2025-01-02",
+      "paymentMonth": "2025-01",
+      "type": "rent",
+      "method": "bank-transfer",
+      "notes": ""
+    },
+    {
+      "id": "pay-002",
+      "unitId": "unit-001",
+      "amount": 2400,
+      "date": "2024-12-01",
+      "paymentMonth": "2024-12",
+      "type": "rent",
+      "method": "bank-transfer",
+      "notes": ""
+    },
+    {
+      "id": "pay-003",
+      "unitId": "unit-001",
+      "amount": 2400,
+      "date": "2024-11-01",
+      "paymentMonth": "2024-11",
+      "type": "rent",
+      "method": "bank-transfer",
+      "notes": ""
+    },
+    {
+      "id": "pay-004",
+      "unitId": "unit-002",
+      "amount": 1550,
+      "date": "2025-01-03",
+      "paymentMonth": "2025-01",
+      "type": "rent",
+      "method": "check",
+      "notes": ""
+    },
+    {
+      "id": "pay-005",
+      "unitId": "unit-002",
+      "amount": 1550,
+      "date": "2024-12-05",
+      "paymentMonth": "2024-12",
+      "type": "rent",
+      "method": "check",
+      "notes": "Paid a few days late"
+    },
+    {
+      "id": "pay-006",
+      "unitId": "unit-002",
+      "amount": 1550,
+      "date": "2024-11-08",
+      "paymentMonth": "2024-11",
+      "type": "rent",
+      "method": "check",
+      "notes": "Late due to bank error (fee waived)"
+    },
+    {
+      "id": "pay-007",
+      "unitId": "unit-004",
+      "amount": 1650,
+      "date": "2025-01-15",
+      "paymentMonth": "2025-01",
+      "type": "rent",
+      "method": "zelle",
+      "notes": ""
+    },
+    {
+      "id": "pay-008",
+      "unitId": "unit-004",
+      "amount": 1650,
+      "date": "2024-12-15",
+      "paymentMonth": "2024-12",
+      "type": "rent",
+      "method": "zelle",
+      "notes": ""
+    },
+    {
+      "id": "pay-009",
+      "unitId": "unit-004",
+      "amount": 1650,
+      "date": "2024-11-15",
+      "paymentMonth": "2024-11",
+      "type": "rent",
+      "method": "zelle",
+      "notes": ""
+    },
+    {
+      "id": "pay-010",
+      "unitId": "unit-005",
+      "amount": 1150,
+      "date": "2025-01-01",
+      "paymentMonth": "2025-01",
+      "type": "rent",
+      "method": "venmo",
+      "notes": ""
+    },
+    {
+      "id": "pay-011",
+      "unitId": "unit-005",
+      "amount": 1150,
+      "date": "2024-12-01",
+      "paymentMonth": "2024-12",
+      "type": "rent",
+      "method": "venmo",
+      "notes": ""
+    },
+    {
+      "id": "pay-012",
+      "unitId": "unit-007",
+      "amount": 712.50,
+      "date": "2025-01-15",
+      "paymentMonth": "2025-01",
+      "type": "rent",
+      "method": "bank-transfer",
+      "notes": "First bi-weekly payment"
+    },
+    {
+      "id": "pay-013",
+      "unitId": "unit-007",
+      "amount": 712.50,
+      "date": "2025-01-01",
+      "paymentMonth": "2025-01",
+      "type": "rent",
+      "method": "bank-transfer",
+      "notes": "Second bi-weekly payment"
+    },
+    {
+      "id": "pay-014",
+      "unitId": "unit-007",
+      "amount": 1425,
+      "date": "2024-12-01",
+      "paymentMonth": "2024-12",
+      "type": "rent",
+      "method": "bank-transfer",
+      "notes": ""
+    }
+  ],
+  "preferences": {
+    "currency": "USD",
+    "dateFormat": "MM/DD/YYYY",
+    "fiscalYearStart": 1,
+    "lateFeePolicy": {
+      "enabled": true,
+      "gracePeriodDays": 5,
+      "flatFee": null,
+      "percentageFee": 5,
+      "dailyFee": null,
+      "maxLateFee": 100
+    }
+  },
+  "notes": {
+    "import": [
+      "This sample data includes 3 properties with 8 total units",
+      "5 units are occupied with active tenants, 3 are vacant",
+      "Payment history demonstrates on-time, late, and bi-weekly payments",
+      "One tenant has a waived late fee to show that feature",
+      "Late fee policy is enabled with 5-day grace period and 5% fee",
+      "All financial figures are realistic for Portland, Maine area"
+    ]
+  }
+}

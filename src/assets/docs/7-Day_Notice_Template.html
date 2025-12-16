@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7-Day Notice to Quit for Nonpayment of Rent</title>
+  <style>
+    @media print {
+      body { margin: 0; }
+      .page { box-shadow: none; }
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 12pt;
+      line-height: 1.4;
+      color: #000;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    
+    .page {
+      max-width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto;
+      padding: 1in;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    h1 {
+      text-align: center;
+      font-size: 14pt;
+      font-weight: bold;
+      margin: 0 0 20px 0;
+    }
+    
+    h2 {
+      text-align: center;
+      font-size: 14pt;
+      font-weight: bold;
+      margin: 30px 0 15px 0;
+    }
+    
+    p {
+      margin: 0 0 15px 0;
+    }
+    
+    .section-header {
+      font-weight: bold;
+      margin: 20px 0 10px 0;
+    }
+    
+    .indent {
+      margin-left: 30px;
+    }
+    
+    .signature-line {
+      margin: 15px 0;
+    }
+    
+    .checkbox-item {
+      margin: 8px 0 8px 30px;
+    }
+    
+    .attempt-line {
+      margin: 5px 0;
+    }
+    
+    .landlord-info {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>7-DAY NOTICE TO QUIT FOR NONPAYMENT OF RENT</h1>
+    
+    <p>Date: {{notice_date}}</p>
+    
+    <p>TO: {{tenant_name}}</p>
+    
+    <p>Of the premises located at {{property_address}}</p>
+    
+    <p>You are hereby notified, pursuant to 14 M.R.S. § 6002(1)(A) and § 6028, that you are in default of your tenancy due to nonpayment of rent.</p>
+    
+    <p>As of the date of this Notice, you are {{days_in_arrears}} days or more in arrears in the payment of rent in the total amount of {{rent_amount}}, representing unpaid rent for the period of {{rent_period_start}} - {{rent_period_end}}, including utilities as provided in your lease agreement dated {{lease_date}}.</p>
+    
+    <p>Because of this default, your tenancy is hereby terminated, and you are required to vacate and surrender possession of the Property within seven (7) calendar days after service of this Notice.</p>
+    
+    <p class="section-header">Right to Cure</p>
+    <p>You may negate the effect of this Notice by paying the full amount of rent due ({{rent_amount}}) within seven (7) calendar days of service.</p>
+    
+    <p class="indent">• Partial payment will NOT cancel this Notice.</p>
+    <p class="indent">• Acceptance of any partial payment shall NOT constitute a waiver of the Landlord's right to proceed with termination.</p>
+    
+    <p class="section-header">After Expiration of This Notice</p>
+    <p>If you do not pay the full amount due and do not vacate within seven (7) days, the Landlord may commence a Forcible Entry and Detainer (eviction) proceeding in District Court.</p>
+    
+    <p>If an eviction action is filed and you wish to remain in the Property, you may still reinstate your tenancy by paying all rental arrears, all rent due as of the date of payment, plus any filing fees and service of process fees actually paid by the Landlord, before the Writ of Possession issues at the completion of the eviction process.</p>
+    
+    <p class="section-header">Notice of Right to a Defense</p>
+    <p>If a judicial proceeding is instituted, you have the right to appear and present a defense.</p>
+    
+    <p class="landlord-info">Landlord/Agent for Landlord:</p>
+    <p class="landlord-info">{{landlord_name}}</p>
+    <p class="landlord-info">{{landlord_address}}</p>
+    
+    <p class="signature-line">Signature: ____________________________</p>
+    <p class="signature-line">Print Name: ____________________________</p>
+    
+    <h2>CERTIFICATE OF SERVICE</h2>
+    
+    <p>I hereby certify that on the {{service_day}} day of {{service_month}}, {{service_year}}, I served a true and correct copy of this 7-Day Notice to Quit for Nonpayment of Rent on the above-named tenant(s) in the following manner (check one):</p>
+    
+    <p class="checkbox-item">[ ] By in-hand delivery to the tenant(s).</p>
+    <p class="checkbox-item">[ ] By leaving a copy at the tenant's last known place of abode with a person of suitable age and discretion residing therein.</p>
+    <p class="checkbox-item">[ ] By certified mail, return receipt requested, sent to the tenant's last known address.</p>
+    
+    <p style="margin-top: 20px;">Attempts at service (if applicable):</p>
+    <p class="attempt-line">DATE: {{attempt1_date}}&nbsp;&nbsp;&nbsp;TIME: {{attempt1_time}}</p>
+    <p class="attempt-line">DATE: {{attempt2_date}}&nbsp;&nbsp;&nbsp;TIME: {{attempt2_time}}</p>
+    <p class="attempt-line">DATE: {{attempt3_date}}&nbsp;&nbsp;&nbsp;TIME: {{attempt3_time}} (left notice at dwelling)</p>
+    
+    <p style="margin-top: 20px;">Executed by:</p>
+    <p>____________________________________</p>
+    <p>[ ] Deputy Sheriff&nbsp;&nbsp;&nbsp;&nbsp;[ ] Landlord/Agent</p>
+  </div>
+</body>
+</html>

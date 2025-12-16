@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notice of Non-Renewal of Lease</title>
+  <style>
+    @media print {
+      body { margin: 0; }
+      .page { box-shadow: none; }
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 12pt;
+      line-height: 1.5;
+      color: #000;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    
+    .page {
+      max-width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto;
+      padding: 1in;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    h1 {
+      text-align: center;
+      font-size: 14pt;
+      font-weight: bold;
+      font-style: italic;
+      margin: 0 0 30px 0;
+    }
+    
+    p {
+      margin: 0 0 20px 0;
+    }
+    
+    .date {
+      margin-bottom: 25px;
+    }
+    
+    .tenant-address {
+      margin-bottom: 5px;
+    }
+    
+    .tenant-address:last-of-type {
+      margin-bottom: 25px;
+    }
+    
+    .section-header {
+      font-weight: bold;
+    }
+    
+    .legal-notice {
+      text-transform: uppercase;
+      margin: 25px 0;
+    }
+    
+    .signature-block {
+      margin-top: 40px;
+    }
+    
+    .signature-line {
+      margin: 20px 0 10px 0;
+    }
+    
+    .landlord-info {
+      margin: 3px 0;
+      padding-left: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>NOTICE OF NON-RENEWAL OF LEASE</h1>
+    
+    <p class="date">{{notice_date}}</p>
+    
+    <p class="tenant-address">{{tenant_name}}</p>
+    <p class="tenant-address">{{tenant_street}}</p>
+    <p class="tenant-address">{{tenant_city_state_zip}}</p>
+    
+    <p><span class="section-header">TO TENANT(S) AND ALL OTHERS IN POSSESSION OF THE PREMISES LOCATED AT:</span></p>
+    
+    <p>{{property_address}}</p>
+    
+    <p><span class="section-header">PLEASE TAKE NOTICE</span> that the lease under which you hold possession of the above described property will terminate pursuant to its own terms on {{lease_end_date}} and will not be renewed for a new term, nor allowed to be converted to a month-to-month tenancy. Please do not tender any money that will pay rent beyond the end of the term. Please further be advised that any money tendered, if accepted, will have been accepted in error and will be returned.</p>
+    
+    <p><span class="section-header">PLEASE TAKE FURTHER NOTICE</span> that you are required to surrender the premises to {{landlord_name}} upon the termination date. Please return the premises in the same condition as you found it upon move-in, normal wear and tear excepted. Furthermore, you are required to return all keys upon vacating the premises. Failure to vacate the premises on or before the termination date will result in legal proceedings against you to recover possession of said premises.</p>
+    
+    <p class="legal-notice">LANDLORD RESERVES ALL THE RIGHTS AND REMEDIES PROVIDED UNDER THE RENTAL AGREEMENT AND UNDER APPLICABLE LAWS OF THE STATE OF MAINE INCLUDING BUT NOT LIMITED TO DAMAGES FOR UNPAID RENT OR PROPERTY AND NOTHING IN THIS NOTICE MAY BE CONSTRUED AS A WAIVER OF SUCH RIGHTS AND REMEDIES.</p>
+    
+    <div class="signature-block">
+      <p>Dated: {{notice_date}}</p>
+      
+      <p class="signature-line">By: ______________________________</p>
+      <p class="landlord-info">{{landlord_name}}</p>
+      <p class="landlord-info">{{landlord_company}}</p>
+      <p class="landlord-info">{{landlord_street}}</p>
+      <p class="landlord-info">{{landlord_city_state_zip}}</p>
+      <p class="landlord-info">{{landlord_phone}}</p>
+    </div>
+  </div>
+</body>
+</html>

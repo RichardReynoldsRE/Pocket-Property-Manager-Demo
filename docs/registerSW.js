@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Pocket-Property-Manager-Demo/sw.js', { scope: '/Pocket-Property-Manager-Demo/' })})}
